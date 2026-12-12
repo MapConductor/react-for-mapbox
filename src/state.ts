@@ -7,7 +7,9 @@
 // react-for-maptiler / react-for-longdo / react-for-maplibre の state.ts と同じ取り決め。
 //
 // ここから出す 2 つは web SDK を実行時に一切参照しない。
-export { MapboxDesign, type MapboxMapDesignType } from './MapboxDesign';
+// The design and the state come from `@mapconductor/js-for-mapbox/state`, which is native-safe
+// for the same reason.
+export { MapboxDesign, type MapboxMapDesignType } from '@mapconductor/js-for-mapbox/state';
 export {
   MapboxViewState,
   useMapboxViewState,

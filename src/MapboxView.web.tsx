@@ -1,4 +1,3 @@
-import { MapboxDesign } from './MapboxDesign';
 import React, { useEffect, useRef, useState, type ReactNode } from 'react';
 import {
   MapContext,
@@ -32,9 +31,13 @@ import {
   markerIconExtentPx,
 } from '@mapconductor/js-sdk-core';
 import { VectorStyleAsDesign, VectorStyleSupportKey } from '@mapconductor/js-sdk-core';
-import { MapboxProvider, MapboxConfig } from './MapboxProvider';
-import type { MapboxViewStateInterface } from './MapboxViewState';
-import type { MapboxViewController } from './MapboxViewController';
+import {
+  MapboxDesign,
+  MapboxProvider,
+  type MapboxConfig,
+  type MapboxViewController,
+  type MapboxViewStateInterface,
+} from '@mapconductor/js-for-mapbox';
 import type { StyleSpecification } from 'mapbox-gl';
 
 export interface MapBoxMapViewProps extends MapViewBaseProps<MapboxViewStateInterface> {
